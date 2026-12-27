@@ -37,7 +37,7 @@ localStorage.removeItem("token");
 setUser(currentuserData.data);
 setLoading(false);
             }else{
-                alert("user is not found");
+                
                 setLoading(false);
             }
             
