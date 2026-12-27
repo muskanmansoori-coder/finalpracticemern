@@ -18,7 +18,7 @@ export const Getsingleuser = () => {
 e.preventDefault();
 try {
     const id= params.id;
-   const res=await fetch(`http://localhost:5000/api/admin/adminusers/update/${id}`,{
+   const res=await fetch(`https://finalpracticemern-1.onrender.com/api/admin/adminusers/update/${id}`,{
     method:"PATCH",
     headers:{
         "Authorization":`Bearer ${token}`,
@@ -52,7 +52,7 @@ navigate("/admin/users")
     //Getsingleuser
     const singleuser = async(id) => {
 try {
-    const res= await fetch(`http://localhost:5000/api/admin/adminusers/${id}`,{
+    const res= await fetch(`https://finalpracticemern-1.onrender.com/api/admin/adminusers/${id}`,{
         method:"GET",
         headers:{
             "Authorization":`Bearer ${token}`

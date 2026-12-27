@@ -11,7 +11,8 @@ const app = express();
 app.use(express.json());
 
 const corsOption = {
-    origin: "http://localhost:5173",
+    origin: ["http://localhost:5173",
+   "https://finalpracticemern-nx9x.vercel.app"],
     methods: ["GET", "POST", "DELETE", "PUT", "PATCH"],
     credentials: true
 };

@@ -11,7 +11,7 @@ export const Adminusers = () =>{
     console.log("token:======================", token);
     const getAdminusers = async() => {
        try {
-        const response = await fetch("http://localhost:5000/api/admin/adminusers",{
+        const response = await fetch("https://finalpracticemern-1.onrender.com/api/admin/adminusers",{
             method:"GET",
             headers:{
                 "Authorization":`Bearer ${token}`
@@ -35,7 +35,7 @@ setUsers(adminusers_data.data);
     //handleClick
     const handleClick = async(id) => {
 try {
-    const res=await  fetch(`http://localhost:5000/api/admin/adminusers/delete/${id}`,{
+    const res=await  fetch(`https://finalpracticemern-1.onrender.com/api/admin/adminusers/delete/${id}`,{
         method:"DELETE",
         headers:{
             "Authorization":`Bearer ${token}`

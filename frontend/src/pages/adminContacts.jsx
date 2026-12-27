@@ -6,7 +6,7 @@ export const Admincontacts = () =>{
     //handleClick
     const handleClick = async(id) => {
 try {
-const res= await fetch(`http://localhost:5000/api/admin/admincontacts/delete/${id}`,{
+const res= await fetch(`https://finalpracticemern-1.onrender.com/api/admin/admincontacts/delete/${id}`,{
     method:"DELETE",
     headers:{
         "Authorization":`Bearer ${token}`,
@@ -27,7 +27,7 @@ if(res.ok){
     const {token}=useAuth();
     const getContacts = async() => {
         try {
-            const res= await fetch("http://localhost:5000/api/admin/admicontacts",{
+            const res= await fetch("https://finalpracticemern-1.onrender.com/api/admin/admicontacts",{
                 method:"GET",
                 headers:{
                     "Authorization":`Bearer ${token}`

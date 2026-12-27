@@ -24,7 +24,7 @@ localStorage.removeItem("token");
         
         try {
             setLoading(true);
-            const response=await fetch("http://localhost:5000/api/authenticated/user",{
+            const response=await fetch("https://finalpracticemern-1.onrender.com/api/authenticated/user",{
                 method:"GET",
                 headers:{
                     "Authorization":`Bearer ${token}`
@@ -49,7 +49,7 @@ setLoading(false);
     //getServiceData
     const getServiceData = async() => {
         try {
-            const response = await fetch("http://localhost:5000/api/data/services",{
+            const response = await fetch("https://finalpracticemern-1.onrender.com/api/data/services",{
                 method:"GET",
             
             });
